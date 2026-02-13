@@ -1,0 +1,9 @@
+Food,test,1.0,1,MEAT
+Food,test,2.0,2,VEGETABLES
+Food,test,3.0,3,FRUITS
+Clothes,tset,1.0,1,MENS
+Clothes,tset,2.0,2,WOMENS
+Clothes,tset,3.0,3,KIDS
+Electronics,sest,1.0,1,FRIDGES
+Electronics,sest,2.0,2,WASHING_MACHINES
+Electronics,sest,3.0,3,MICROWAVES
